@@ -1,9 +1,9 @@
 ## Hi there 👋
 
-I'm Paulo — a Canberra-based APS technical workflow designer focused on modular systems, clarity-first documentation, and reproducible workspaces.
+I'm Paulo — a technical workflow designer focused on modular systems, clarity-first documentation, and reproducible workspaces.
 
 ### What I do
-- Technical workflow design (APS)
+- Technical workflow design
 - Modular system architecture across entire system infrastructures
 - Troubleshooting complex processes end-to-end
 - Clarity-first documentation and communication
@@ -13,7 +13,7 @@ I'm Paulo — a Canberra-based APS technical workflow designer focused on modula
 ### Technical skills
 - **R** — data transformation, reproducible pipelines, structured decision models  
 - **AMPL** — optimisation modelling and workflow integration  
-- **FAME** — batch utilities, metadata workflows, APS/ABS system context  
+- **FAME** — batch utilities, metadata workflows, system context  
 - **VBA** — automation, low-friction tooling inside legacy environments  
 
 ### What I’m good at
@@ -24,5 +24,5 @@ I'm Paulo — a Canberra-based APS technical workflow designer focused on modula
 - Understanding how entire infrastructures fit together — data, tools, workflows, and people
 
 ### Current focus
-- Improving APS workflows
+- Improving workflows
 - Building reproducible personal systems
